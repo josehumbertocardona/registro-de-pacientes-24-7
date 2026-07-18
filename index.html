@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clínica - Control de Urgencias 24/7</title>
+    <!-- Enlace al archivo de estilos CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="contenedor">
+        <h2>🏥 Clínica: Urgencias 24/7</h2>
+        <p>Monitoreo continuo de ingresos. Presiona el botón cada vez que ingrese un nuevo paciente por urgencias:</p>
+        
+        <!-- Botón de registro de pacientes en tiempo real -->
+        <button onclick="registrarPacienteActual()" style="background-color: #2b6cb0;">
+            ➕ Registrar Ingreso de Paciente
+        </button>
+
+        <!-- Contenedor donde el ciclo FOR de JavaScript dibujará el reporte de las 24 horas -->
+        <div id="resultado">
+            <h3 style="color: #a0aec0; text-align: center; margin-top: 20px;">
+                Esperando primer registro...
+            </h3>
+        </div>
+    </div>
+
+    <!-- Enlace al archivo de lógica JavaScript -->
+    <script src="script2.js"></script>
+</body>
+</html>
